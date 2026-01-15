@@ -28,7 +28,7 @@
 		"esm": "^3.2.25",
 		"mock-require": "^3.0.3",
 		"netlify-cli": "^5.2.0",
-		"sinon": "^11.1.1"
+		"sinon": "^21.0.1"
 	},
 	"ava": {
 		"files": [
